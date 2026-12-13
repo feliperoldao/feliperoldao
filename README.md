@@ -57,8 +57,8 @@ Minha trajetória se apoia em três pilares: **Integration Engineering**, **DevO
 |---------|---------|-------|
 | 2024 – hoje | Bradesco | IT Specialist Cloud |
 | 2020 – 2024 | Rumo | Arquiteto de software |
-| 2020 – 2021 | Grupo Tigre | Consultor MuleSoft |
-| 2020 | Harpia Cloud (Alpargatas) | Consultor MuleSoft |
+| 2020 – 2021 | Grupo Tigre (freelancer) | Consultor MuleSoft |
+| 2020 | Harpia Cloud | Consultor MuleSoft |
 | 2019 – 2020 | Grupo GBI (Gol) | Consultor SOA / API |
 | 2018 – 2019 | SKY Brasil | Líder técnico |
 | 2017 – 2018 | Rumo | Arquiteto de integração e solução |
