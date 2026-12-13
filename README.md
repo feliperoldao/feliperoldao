@@ -62,8 +62,8 @@ Minha trajetória se apoia em três pilares: **Integration Engineering**, **DevO
 | 2019 – 2020 | Grupo GBI (Gol) | Consultor SOA / API |
 | 2018 – 2019 | SKY Brasil | Líder técnico |
 | 2017 – 2018 | Rumo | Arquiteto de integração e solução |
-| 2016 – 2017 | BRQ (GVT/VIVO) | Arquiteto de integração |
-| 2011 – 2016 | Grupo Mult (MRV/Ferrous/Gol/Prosegur) | Consultor Java EE / SOA |
+| 2016 – 2017 | BRQ (GVT / VIVO) | Arquiteto de integração |
+| 2011 – 2016 | Grupo Mult (MRV / Ferrous / Gol / Prosegur) | Consultor Java EE / SOA |
 | 2010 – 2011 | Prodemge | Analista desenvolvedor |
 | 2009 – 2010 | CPM Braxis Capgemini | Desenvolvedor Java |
 | 2007 - 2008 | Distribuidora Aladim Ltda | Trainee (suporte técnico e infraestrutura de TI) |
